@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>java script</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg z-3">
+            <div class="container ">
+            <a class="navbar-brand me-auto" href="#">
+               <img src="./LogoMakr-9n7D2l.png" class="fluid-img" alt="" srcset="">
+            </a>
+            <button class="navbar-toggler border border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars text-dark "></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav text-center ms-auto my-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Product System</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link ms-4" href="./page/Invoices.html">Invoices</a>
+        </li>
+    </ul>
+    </div>
+  </div>
+</nav>
+        <!-- Product -->
+<div class="product-section">
+<div class="container p-5 mt-5 shadow bg-white border rounded-5 ">
+    <h2 class="text-center"> <span class="title-card">Product</span> Management System</h2>
+    <div class="form-group mb-3">
+<label for="ProductName" class="h5 mt-3 mb-3"><span class="title-input fs-3">Product</span> Name</label>
+<input type="text" id="ProductName" onkeyup="validationProductName()" class="form-control">
+<p class="text-info  d-none" id="name-error">Error: the word must start with a capital letter. </p>
+    </div>
+
+        <div class="form-group mb-3">
+<label for="ProductPrice" class="h5 mb-3"><span class="title-input fs-3">Product</span> Price</label>
+<input type="number" id="ProductPrice" onkeyup="validationProductPrice()" class="form-control">
+<p class="text-info  d-none" id="price-error">Error: it must start with 2–9 digits. </p>
+    </div>
+
+        <div class="form-group mb-3">
+<label for="ProductCate" class="h5 mb-3"><span class="title-input fs-3">Product</span> Category</label>
+<input type="text" id="ProductCate" class="form-control">
+    </div>
+
+         <div class="form-group mb-3">
+<label for="ProductDesc" class="h5 mb-3"><span class="title-input fs-3">Product</span> Description</label>
+<input type="text" id="ProductDesc" class="form-control">
+    </div>
+
+<button onclick="addProduct()" id="mainBtn" class="btn btn-outline-info">Add Product</button>
+</div>
+</div>
+<!-- Search -->
+ <div class="search-section">
+<div class="container mb-5 shadow mt-5 p-5 bg-white rounded-5  border">
+    <div class="form-group mb-3">
+<label for="Search" class="h4 mt-3 mb-3"><span class="title-card fs-3">Search </span></label>
+<input type="search" id="Search" oninput="searchProduct(this.value)" class="form-control">
+   </div>
+
+</div>
+</div>
+<!-- Table -->
+ <div class="Tabel-section">
+ <div class="main-table container mb-5 p-5 bg-white rounded-5 border shadow ">
+ <div class="product-table table-responsive  p-3">
+ <table class="table my-3">
+        <thead>
+    <th >ID</th>
+    <th >ProductName</th>
+    <th >ProductPrice</th>
+    <th >ProductCate</th>
+    <th >ProductDesc</th>
+    <th >Code</th>
+    <th >Update</th>
+    <th >Delete</th>
+    </thead>
+<tbody class=" " id="MYRow">
+</tbody>
+ </table>
+</div>
+ </div>
+ </div>
+<!--show  Invoice -->
+<div class="invoice-section">
+<div class="container mb-5 p-5 bg-white rounded-5 border shadow">
+    <div class="d-flex flex-column flex-lg-row align-items-center ">
+        <h2 class="text-center m-2"> <span class="title-card">Invoices </span> Overview</h2>
+        <button class="btn btn-outline-info ms-md-auto m-2" onclick="viewInvoices()"  id="view-btn">View Invoices</button>
+    </div>  
+    <div class="searchinvoice my-3 d-none" id="search-invoice">
+        <div class="form-group mb-3">
+            <label for="Search" class="h4 mt-3 mb-3"><span class="title-card fs-3">Search </span></label>
+            <input type="search" id="Searchinvoices" oninput="searchInvoice(this.value)" class="form-control">
+            <p class="text-info d-none " id="search-comment">Search by customer phone number.</p>
+        </div>
+    </div>
+    <div class="invoices d-none my-3" id="display-invoices">
+    
+    </div>  
+</div>
+</div>
+<footer>
+    <p class="mx-auto py-5 text-center text-black-50">All rights reserved © 2025</p>
+</footer>
+    </header>
+    <script src="./js/java.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

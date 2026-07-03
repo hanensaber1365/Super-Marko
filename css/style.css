@@ -1,0 +1,60 @@
+:root{
+    --milky-color:#f7f7f7;
+    --babyblue-color:#89CFF0;
+    --white-color:#ffffff;
+}
+body{
+    margin: 0px;
+    background-color: var(--milky-color);
+}
+/*start navbar*/
+.navbar{
+    background-color: var(--babyblue-color);
+}
+.nav-link{
+    font-size: 22px;
+    font-weight: 500;
+    color: var(--white-color);
+}
+/*end navbar*/
+/*start product mangement system*/
+.title-card{
+    color: var(--babyblue-color);
+    font-size: 55px;
+}
+@media (max-width: 991.98px) {
+    .title-card {
+        font-size: 30px !important;
+    }
+}
+.title-input{
+    color: var(--babyblue-color);
+    font-size: 50px;
+}
+@media (max-width: 991.98px) {
+    .title-input {
+        font-size: 20px !important;
+    }
+}
+.product-table::-webkit-scrollbar {
+    height: 0px;
+    width: 0px;
+}
+
+.invoice-table::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+.invoice-table {
+    scrollbar-width: none;
+}
+
+.invoice-table {
+    overflow-x: auto !important;
+    scrollbar-width: none !important;
+}
+/*end product system*/
+/*section Table*/
+.product-table{
+    height: 500px;
+}

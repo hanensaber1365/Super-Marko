@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>java script</title>
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg z-3">
+            <div class="container ">
+            <a class="navbar-brand me-auto" href="../index.html">
+               <img src="../LogoMakr-9n7D2l.png" class="fluid-img" alt="" srcset="">
+            </a>
+            <button class="navbar-toggler border border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars text-dark "></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav text-center ms-auto my-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="../index.html">Product System</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link ms-4" href="#">Invoices</a>
+        </li>
+    </ul>
+    </div>
+  </div>
+</nav>
+        <!-- Customer Details -->
+        <div class="container p-5 mt-5 shadow bg-white border rounded-5 ">
+            <h2 class="text-center"> <span class="title-card">Customer </span> Details</h2>
+            <div class="form-group mb-3">
+            <label for="CustomerName" class="h5 mt-3 mb-3"><span class="title-card fs-3">Customer</span> Name</label>
+            <input type="text" id="CustomerName" onkeyup="validationCustomerName()" class="form-control">
+            <p class="text-info  d-none" id="Customername-error">Enter full name with three parts, each starting with a capital letter. </p>
+        </div>
+
+        <div class="form-group mb-3">
+            <label for="CustomerPhone" class="h5 mb-3"><span class="title-card fs-3">Customer</span> Phone</label>
+            <input type="number" id="CustomerPhone" onkeyup="validationCustomerPhone()" class="form-control">
+            <p class="text-info  d-none" id="phone-error">Enter a valid 11-digit Egyptian phone number (010, 011, 012, 015). </p>
+        </div>
+        <button onclick="addCustomer()" id="CustomerBtn" class="btn btn-outline-info">Add Customer </button>
+</div>
+
+        <!-- Customer Purchase Details -->
+        <div class="container mb-5 shadow mt-5 p-5 bg-white rounded-5  border">
+            <h2 class="text-center"> <span class="title-card">Customer </span>Purchase Details</h2>
+            <div class="form-group mb-3">
+                <label for="productCode" class="h5 mt-3 mb-3"><span class="title-card fs-3">Product </span> Code</label>
+                <input type="number" id="productCode" class="form-control">
+                <p class="text-info  d-none" id="not-find">I couldn’t find the product with this code.</p>
+            </div>
+            <div class="form-group mb-3">
+            <label for="Quantity" class="h5 mb-3"><span class="title-card fs-3">Quan</span>tity</label>
+            <input type="number" id="Quantity" class="form-control">
+        </div>
+        <button onclick="addOrders()" id="Purchase-Btn" class="btn btn-outline-info">Add Purchase Details</button>
+        </div>
+        <!-- Invoice -->
+        <div class="container mb-5 p-5 bg-white rounded-5 border shadow">
+            <div ><h1 class="title-card mb-5 text-center">Invoices</h1></div>
+            <div class="customer-details" id="header-invoice">
+                
+            </div>
+            <div class="invoice-table table-responsive">
+            <table class="table my-5 ">
+                <thead>
+                    <th >ID</th>
+                    <th >ProductName</th>
+                    <th >ProductPrice</th>
+                    <th >ProductCate</th>
+                    <th >ProductDesc</th>
+                    <th >Code</th>
+                    <th >Quantity</th>
+                    <th >TotalPrice</th>
+                    <th >Update</th>
+                    <th >Delete</th>
+                </thead>
+                <tbody id="Invoice">
+        
+                </tbody>
+            </table>
+            </div>
+            <div class="d-flex align-items-center " id="footer-invoices">
+                
+            </div>
+        </div>
+        <footer>
+    <p class="mx-auto py-5 text-center text-black-50">All rights reserved © 2025</p>
+</footer>
+    </header>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/invoices.js"></script>
+</body>
+</html>
